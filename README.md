@@ -1,4 +1,6 @@
 # Experiment 2: Automatic Street Light Control Using Raspberry Pi 4 and LDR
+## Name: 
+## Reg No:
 # Aim
 To design and simulate an automatic street light control system using Raspberry Pi 4 and a Light Dependent Resistor (LDR), which automatically switches the street light ON or OFF based on the surrounding light intensity.
 # Components Required
