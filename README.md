@@ -1,4 +1,4 @@
-# Experiment 2: Automatic Street Light Control Using Raspberry Pi 4 and LDR
+# Experiment ___: Automatic Street Light Control Using Raspberry Pi 4 and LDR
 ## Name: 
 ## Reg No:
 # Aim
